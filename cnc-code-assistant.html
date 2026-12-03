@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNC Code Assistant | Solvere</title>
+<meta name="description" content="A Windows app for CNC machine shops: turn an engineering drawing into G-code, optimize existing programs, and check every cut in our own 3D simulator, with the AI on your own server.">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;700&family=Noto+Sans+Tamil:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=9">
+</head>
+<body class="theme-dark">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Solvere home">Solvere</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-label">Menu</span><span class="bars"><span></span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="digital-manual.html">Digital manual</a>
+      <a href="cnc-code-assistant.html" aria-current="page">CNC Code Assistant</a>
+      <a href="index.html#industries">Industries</a>
+      <a href="index.html#trust">Why trust us</a>
+      <a class="btn" href="#start">Start a project</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="crumb"><div class="wrap"><a class="link-arrow link-back" href="index.html#solutions"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>All solutions</a></div></div>
+
+<section class="split" aria-labelledby="page-title">
+  <div class="split-text">
+    <ul class="tags"><li class="tag">Solution</li><li class="tag">CNC machine shops</li></ul>
+    <h1 id="page-title">From drawing to checked G-code.</h1>
+    <p class="lead">A Windows app that reads an engineering drawing and writes G-code for lathes and 3-axis VMCs, improves the programs you already run, and shows every cut in our own 3D simulator. The AI runs on a server in your shop.</p>
+    <div class="btns">
+      <a class="btn" href="#start">Start with one part<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <a class="link-arrow" href="#how">See how it works<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+    </div>
+  </div>
+  <div class="split-media"><video data-autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=1400&q=70" aria-hidden="true"><source src="https://videos.pexels.com/video-files/19791092/19791092-uhd_2560_1440_60fps.mp4" type="video/mp4"></video></div>
+</section>
+
+<div class="section">
+  <div class="wrap detail">
+    <article>
+      <section class="chapter" id="problem" aria-labelledby="c1">
+        <h2 id="c1">Programming takes hours. Mistakes cost parts.</h2>
+        <p>Most shops still write routine programs by hand, and find mistakes only when the tool meets the metal.</p>
+        <figure><img src="https://images.unsplash.com/photo-1712850342263-24317669a5c4?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1712850342263-24317669a5c4?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1712850342263-24317669a5c4?auto=format&fit=crop&w=960&q=70 960w, https://images.unsplash.com/photo-1712850342263-24317669a5c4?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1712850342263-24317669a5c4?auto=format&fit=crop&w=1920&q=70 1920w" sizes="(max-width: 900px) 100vw, 62vw" alt="A cutting tool machining a block of aluminium" loading="lazy" decoding="async"><figcaption>Mistakes are usually found when the tool meets the metal.</figcaption></figure>
+        <ul class="points"><li><b>Hours at the keyboard.</b>Routine programs typed line by line.</li><li><b>Mistakes on the machine.</b>A wrong line can crash the tool.</li><li><b>Old programs waste time.</b>Extra tool changes and slow feeds.</li><li><b>Drawings leave the shop.</b>Online tools mean sharing them.</li></ul>
+      </section>
+
+      <section class="chapter" id="how" aria-labelledby="c2">
+        <h2 id="c2">From drawing to machine, in five steps.</h2>
+        <ol class="pipeline">
+      <li><span class="num">1</span><div><h3>Machine profile</h3>
+        <dl><div><dt>In</dt><dd>Machine type, limits, speeds and tools.</dd></div><div><dt>Out</dt><dd>A profile every program must fit.</dd></div></dl></div></li>
+      <li><span class="num">2</span><div><h3>Drawing</h3>
+        <dl><div><dt>In</dt><dd>An image of the drawing.</dd></div><div><dt>Out</dt><dd>Dimensions, holes, slots and pockets, checked by you.</dd></div></dl></div></li>
+      <li><span class="num">3</span><div><h3>Generate or optimize</h3>
+        <dl><div><dt>In</dt><dd>The checked drawing, or an old program.</dd></div><div><dt>Out</dt><dd>A G-code draft.</dd></div></dl></div></li>
+      <li><span class="num">4</span><div><h3>Simulate</h3>
+        <dl><div><dt>In</dt><dd>The draft.</dd></div><div><dt>Out</dt><dd>The 3D cut, machining time and warnings.</dd></div></dl></div></li>
+      <li><span class="num">5</span><div><h3>Export</h3>
+        <dl><div><dt>In</dt><dd>The checked program.</dd></div><div><dt>Out</dt><dd>A file for the machine.</dd></div></dl></div></li>
+    </ol>
+      </section>
+
+      <section class="chapter" id="tools" aria-labelledby="c3">
+        <h2 id="c3">Three tools in one app.</h2>
+        <div class="groups">
+          <div><h3>Generate</h3><p>Reads the drawing and writes G-code for your machine and tools.</p></div>
+          <div><h3>Optimize</h3><p>Cuts long retracts, extra tool changes and slow feeds from old programs.</p></div>
+          <div><h3>Simulate</h3><p>Shows every cut in 3D before the machine moves.</p></div>
+        </div>
+        <div class="code code--diff"><div class="code-head"><span>Optimize: before and after</span><span>Illustrative example</span></div><pre><code><span class="ln del"><span class="cm">(BEFORE: RETRACT TO Z100)</span></span><span class="ln del">G81 G98 X40.0 Y0 Z-12.0 R100.0 F80</span><span class="ln add"><span class="cm">(AFTER: RETRACT TO R2, F120)</span></span><span class="ln add">G81 G99 X40.0 Y0 Z-12.0 R2.0 F120</span></code></pre></div>
+      </section>
+
+      <section class="chapter" id="simulator" aria-labelledby="c4">
+        <h2 id="c4">Our own simulator.</h2>
+        <p>See the cut, the machining time and any risky line before anything runs. Press play for a simple 2D preview.</p>
+        <div class="player" data-player>
+      <div class="player-view">
+        <svg viewBox="-100 -100 200 200" role="img" aria-label="Top view of a flange plate. The end mill cuts the round outline, then the drill makes four holes.">
+          <defs><pattern id="pgrid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#2c2c2c" stroke-width=".6"/></pattern></defs>
+          <rect x="-100" y="-100" width="200" height="200" fill="url(#pgrid)"/>
+          <rect class="stock" x="-80" y="-80" width="160" height="160"/>
+          <path class="contour" d="M0 60 A60 60 0 1 1 0 -60 A60 60 0 1 1 0 60"/>
+          <circle class="hole" cx="40" cy="0" r="4.25"/><circle class="hole" cx="0" cy="-40" r="4.25"/><circle class="hole" cx="-40" cy="0" r="4.25"/><circle class="hole" cx="0" cy="40" r="4.25"/>
+          <g class="tool" transform="translate(0 0)"><circle r="5"/><path d="M-9 0H9M0 -9V9"/></g>
+          <text x="-94" y="94" class="axis">X →</text><text x="-94" y="-86" class="axis">Y ↑</text>
+        </svg>
+        <div class="readout">
+          <span><b>Line</b> <span data-line>01</span></span>
+          <span><b>Tool</b> <span data-tool>—</span></span>
+          <span><b>Time</b> <span data-time>0 min 00 s</span></span>
+        </div>
+      </div>
+      <div class="player-code">
+        <div class="code "><div class="code-head"><span>O1001.nc</span><span>Illustrative example</span></div><pre><code><span class="ln">O1001 <span class="cm">(FLANGE PLATE)</span></span><span class="ln">G21 G17 G40 G49 G80 G90</span><span class="ln">T1 M06 <span class="cm">(10 MM END MILL)</span></span><span class="ln">G54 G00 X0 Y-60.0 S3000 M03</span><span class="ln">G43 H01 Z5.0 M08</span><span class="ln">G01 Z-3.0 F200</span><span class="ln">G02 X0 Y-60.0 I0 J60.0 F600 <span class="cm">(OUTLINE)</span></span><span class="ln">G00 Z25.0</span><span class="ln">T2 M06 <span class="cm">(8.5 MM DRILL)</span></span><span class="ln">G43 H02 Z25.0 S1200 M03</span><span class="ln">G81 G99 X40.0 Y0 Z-12.0 R2.0 F120</span><span class="ln">X0 Y40.0</span><span class="ln">X-40.0 Y0</span><span class="ln">X0 Y-40.0</span><span class="ln">G80 G00 Z25.0 M09</span><span class="ln">G91 G28 Z0 M05</span><span class="ln">M30</span></code></pre></div>
+        <button class="btn btn--light player-btn" type="button" data-play aria-pressed="false">Play preview</button>
+      </div>
+    </div>
+      </section>
+
+      <section class="chapter" id="who" aria-labelledby="c5">
+        <h2 id="c5">Who it helps.</h2>
+        <ul class="points"><li><b>Programmers and machinists.</b>Less typing, a safer first run.</li><li><b>Shop owners.</b>More parts out, fewer crashes.</li><li><b>Trainees.</b>Learn on screen, not on the machine.</li><li><b>Estimators.</b>Know the machining time before you quote.</li></ul>
+      </section>
+
+      <section class="chapter" id="status" aria-labelledby="c6">
+        <h2 id="c6">Where it stands today.</h2>
+        <div class="groups">
+          <div><h3>Built</h3><p>The app, machine setup, drawing reading, code generation and optimization, and the Simulator.</p></div>
+          <div><h3>Known limits</h3><p>Reading a drawing takes several minutes on a 4 GB graphics card. Threading, G72/G73 and sub-programs aren&rsquo;t simulated yet.</p></div>
+          <div><h3>Coming next</h3><p>A review step before code is written, and a stricter code checker.</p></div>
+        </div>
+        <div class="note">
+          <h3>Not a replacement for the operator.</h3>
+          <p>A qualified person checks every program before cutting.</p>
+        </div>
+      </section>
+
+      <section class="chapter" id="tech" aria-labelledby="c7">
+        <h2 id="c7">Specifications.</h2>
+        <div class="table-wrap"><table class="spec"><caption>CNC Code Assistant specifications</caption><tbody><tr><th scope="row">App</th><td>Windows desktop app, built with Flutter</td></tr><tr><th scope="row">Machines</th><td>Lathes and 3-axis VMCs</td></tr><tr><th scope="row">Inputs</th><td>A drawing image, or an existing G-code program</td></tr><tr><th scope="row">Output</th><td>A G-code program file</td></tr><tr><th scope="row">Drawing reading</th><td>Open-source vision model on your server</td></tr><tr><th scope="row">Code writing</th><td>Open-source language model on your server, with Ollama</td></tr><tr><th scope="row">Connection</th><td>Encrypted link between the app and your server</td></tr><tr><th scope="row">Simulator</th><td>3D view, machining time, line-by-line warnings</td></tr></tbody></table></div>
+      </section>
+    </article>
+    <aside aria-labelledby="glance-title">
+      <div class="glance">
+        <h2 id="glance-title">At a glance</h2>
+        <dl><dt>Product</dt><dd>Windows app with its own AI server</dd><dt>Who uses it</dt><dd>Programmers, machinists, trainees and estimators</dd><dt>Machines</dt><dd>Lathes and 3-axis VMCs</dd><dt>Does</dt><dd>Generate, optimize and simulate G-code</dd><dt>Your data</dt><dd>Drawings stay on your own hardware</dd><dt>Today</dt><dd>Working, and still improving</dd></dl>
+        <a class="btn" href="mailto:hello@yourcompany.com?subject=CNC%20Code%20Assistant%20enquiry">Start a project<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      </div>
+    </aside>
+  </div>
+</div>
+
+
+<section class="cta" id="start" aria-labelledby="start-title">
+  <figure><img src="https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=960&q=70 960w, https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=1920&q=70 1920w" sizes="(max-width: 900px) 100vw, 50vw" alt="Close-up of a lathe turret and cutting tools" loading="lazy" decoding="async"></figure>
+  <div class="cta-body">
+    <h2 id="start-title">Start with one part.</h2>
+    <p>Send us the drawing of a part you make often. We&rsquo;ll generate and simulate its program with you.</p>
+    <div class="btns">
+      <a class="btn btn--light" href="mailto:hello@yourcompany.com?subject=CNC%20Code%20Assistant%20enquiry">Start a project<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <a class="btn btn--outline-light" href="index.html#solutions">See all solutions</a>
+    </div>
+    <p class="mail">Or write to us at <a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></p>
+  </div>
+</section>
+
+
+<section class="section section--grey" aria-labelledby="related-title">
+  <div class="wrap">
+    <div class="section-head"><h2 id="related-title">More from Solvere</h2></div>
+    <div class="related">
+      <figure class="shot" data-shot data-quad="0.1988,0.1982 0.4913,0.1760 0.4726,0.7244 0.1723,0.6591" data-mask="0.5201,0.3767 0.4978,0.3954 0.4831,0.4024 0.4737,0.4164 0.4644,0.4374 0.4496,0.4631 0.4341,0.4911 0.4216,0.5214 0.4131,0.5518 0.4068,0.5868 0.4029,0.6311 0.3998,0.6801 0.3983,0.7501 0.3983,1.0 1.0,1.0 1.0,0.3767">
+          <img src="https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=960&q=70 960w, https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=1920&q=70 1920w" sizes="(max-width: 900px) 100vw, 42vw" alt="Gloved hands holding a tablet that shows a Solvere digital manual guide on a production line" loading="lazy" decoding="async">
+          <div class="shot-screen" aria-hidden="true">
+            <div class="ui">
+              <div class="ui-bar"><b>Solvere Manual</b><span>Air compressor C-2</span><span class="ui-r">Offline &middot; <u>EN</u> | <span class="ta">தமிழ்</span></span></div>
+              <div class="ui-body">
+                <div class="ui-photo"><img src="https://images.unsplash.com/photo-1759148414485-5f624fe9d1ea?auto=format&fit=crop&w=480&q=70" alt=""><i class="ui-ring"></i></div>
+                <div class="ui-main">
+                  <small>Fault: high discharge temperature</small>
+                  <h4>Clean the cooler fins</h4>
+                  <div class="ui-steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><span>Step 3 of 7</span></div>
+                  <div class="ui-safety"><b>Safety first</b>Isolate the compressor and release the pressure before opening any cover.</div>
+                  <p>Check the cooler fins for dust and blockage. Clean them with low-pressure air, from the inside out.</p>
+                  <div class="ui-nav"><span>Back</span><span class="on">Next step</span></div>
+                </div>
+              </div>
+            </div>
+            <i class="shot-glare"></i>
+          </div>
+          <img class="shot-top" src="https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=960&q=70 960w, https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1669101602104-bfa264a17cce?auto=format&fit=crop&w=1920&q=70 1920w" sizes="(max-width: 900px) 100vw, 42vw" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        </figure>
+      <div class="related-body">
+        <ul class="tags"><li class="tag">Solution</li><li class="tag">Maintenance and operations</li></ul>
+        <h3>Digital manual</h3>
+        <p>Manuals and know-how as step-by-step guides on any phone, in English or Tamil.</p>
+        <a class="link-arrow" href="digital-manual.html">Explore the digital manual<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h2>Solvere</h2>
+        <p>Practical AI solutions for engineering teams, from the people who keep equipment running to the shops that make the parts.</p>
+      </div>
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="digital-manual.html">Digital manual</a></li>
+          <li><a href="cnc-code-assistant.html">CNC Code Assistant</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="index.html#solutions">Our solutions</a></li>
+          <li><a href="index.html#industries">Industries</a></li>
+          <li><a href="digital-manual.html#process">How we build a manual</a></li>
+          <li><a href="index.html#trust">Why trust us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></li>
+          <li>Coimbatore, Tamil Nadu</li>
+        </ul>
+      </div>
+    </div>
+    <span class="wordmark" aria-hidden="true">Solvere</span>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Solvere</span>
+      <span>Photos and video: Unsplash and Pexels</span>
+    </div>
+  </div>
+</footer>
+<script src="site.js?v=9"></script>
+</body>
+</html>
